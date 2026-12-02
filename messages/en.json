@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Hogares Victoria",
+    "titleTemplate": "%s · Hogares Victoria",
+    "defaultTitle": "Hogares Victoria · Shelter and support for people facing addiction",
+    "defaultDescription": "A non-profit association in Madrid that walks alongside people affected by addiction and their families: residential care, guidance, prevention and social reintegration.",
+    "ogAlt": "Hogares Victoria — Everyone deserves a second chance",
+    "pages": {
+      "home": {
+        "title": "Hogares Victoria · Everyone deserves a second chance",
+        "description": "Residential care, personal support and hope for people facing addiction and for their families. A non-profit association based in Madrid."
+      },
+      "help": {
+        "title": "Get help",
+        "description": "If you are struggling with addiction, or supporting someone who is, you can talk to us. Phone, email and a simple first-contact form."
+      },
+      "about": {
+        "title": "About us",
+        "description": "Founded in Lima in 1986 and working in Madrid since 2023. The history, mission, vision, principles and recognition of Hogares Victoria."
+      },
+      "work": {
+        "title": "Our work",
+        "description": "Residential care, one-to-one support, street outreach, family support, training, social reintegration and help with basic needs."
+      },
+      "stories": {
+        "title": "Stories",
+        "description": "Testimonies, interviews and videos published by Hogares Victoria on its official channel."
+      },
+      "impact": {
+        "title": "Impact and transparency",
+        "description": "Results for 2024 and 2025, annual accounts and downloadable official reports of the Hogares Victoria Association of Spain."
+      },
+      "donate": {
+        "title": "Get involved",
+        "description": "Donate via PayPal or bank transfer, volunteer, or partner with us as an organisation. This is how Hogares Victoria keeps going."
+      },
+      "volunteer": {
+        "title": "Volunteer",
+        "description": "Your time can change lives too. Tell us who you are and how you would like to help Hogares Victoria."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Phone, email, addresses and contact form for the Hogares Victoria Association of Spain."
+      },
+      "legalNotice": {
+        "title": "Legal notice",
+        "description": "Legal notice for the website of the Hogares Victoria Association of Spain."
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "description": "How the Hogares Victoria Association of Spain handles the information you share on this website."
+      },
+      "cookies": {
+        "title": "Cookie policy",
+        "description": "Which cookies this website uses and how to manage them."
+      },
+      "notFound": {
+        "title": "Page not found"
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "work": "Our work",
+    "stories": "Stories",
+    "impact": "Impact",
+    "getInvolved": "Get involved",
+    "contact": "Contact",
+    "help": "I need help",
+    "helpShort": "Help",
+    "donate": "Donate",
+    "volunteer": "Volunteer",
+    "transparency": "Transparency",
+    "skip": "Skip to main content",
+    "mainNav": "Main navigation",
+    "mobileNav": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "switchTo": "Switch to {language}",
+    "langEs": "Español",
+    "langEn": "English",
+    "home_aria": "Hogares Victoria — home",
+    "callUs": "Call us",
+    "breadcrumb": "Breadcrumb"
+  },
+  "common": {
+    "opensNewTab": "(opens in a new tab)",
+    "readMore": "Read more",
+    "learnMore": "Learn more",
+    "seeProgram": "See the programme",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copiedIban": "IBAN copied to clipboard",
+    "copyFailed": "Couldn’t copy. Please select the text manually.",
+    "source": "Source",
+    "year": "Year",
+    "openMap": "View on map",
+    "download": "Download",
+    "pdf": "PDF",
+    "scroll": "Scroll",
+    "previous": "Previous",
+    "next": "Next",
+    "close": "Close",
+    "backHome": "Back to home",
+    "draftLegal": "Draft pending legal review",
+    "draftLegalText": "This document was drafted from the information available but has not yet been reviewed or approved by a legal adviser. It should not be considered a final legal text. The Spanish version prevails.",
+    "lastUpdated": "Last updated · {date}",
+    "cursorView": "View",
+    "cursorPlay": "Watch",
+    "cursorPdf": "Open PDF",
+    "marquee": [
+      "A home",
+      "Support",
+      "Families",
+      "Hope",
+      "Restoration",
+      "New beginnings"
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Hogares Victoria Association · Spain",
+      "line1": "Everyone",
+      "line2": "deserves a",
+      "line3": "second chance.",
+      "subtitle": "At Hogares Victoria we walk alongside people facing addiction, offering a home, guidance and hope so they can start again.",
+      "ctaHelp": "I need help",
+      "ctaWork": "See our work"
+    },
+    "bridge": {
+      "helpEyebrow": "Is it you, or someone close to you?",
+      "helpTitle": "Talk to us",
+      "helpText": "You don’t need to have anything figured out. One phone call is enough to begin.",
+      "helpCta": "How to ask for help",
+      "donateEyebrow": "No public grants in 2025",
+      "donateTitle": "Keep a home open",
+      "donateText": "All of this work is funded by members, donors and the crafts made in our workshops.",
+      "donateCta": "Make a donation"
+    },
+    "purpose": {
+      "eyebrow": "What we do",
+      "title": "A place to start again.",
+      "text": "Welcome. If you have found your way here, perhaps you are looking for a way out, a second chance, or simply someone who will listen without judging you. At Hogares Victoria, that place exists.",
+      "items": [
+        {
+          "title": "A home",
+          "text": "A house in Quijorna (Madrid) offering a bed, meals and a shared routine while everything else is rebuilt."
+        },
+        {
+          "title": "Support",
+          "text": "One-to-one and group sessions, emotional and spiritual support, and guidance for families too."
+        },
+        {
+          "title": "New beginnings",
+          "text": "Workshops, training and preparation to return to family, social and working life with independence."
+        }
+      ]
+    },
+    "manifesto": {
+      "eyebrow": "Our motto",
+      "lines": [
+        "We have lived it.",
+        "We have suffered it.",
+        "We have overcome it."
+      ],
+      "quote": "We are people who have been through the pain of addiction and found restoration. We know how it feels, and that is why we open our doors with love.",
+      "quoteSource": "The association’s welcome message",
+      "note": "This is the motto of the organisation and sums up its roots: a work built by people who know addiction from the inside."
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": [
+        "A home can be",
+        "the beginning of",
+        "a new story."
+      ],
+      "p1": "Hogares Victoria is a non-profit civil association with a Christian identity, devoted to residential care and holistic support for people struggling with addiction and social vulnerability.",
+      "p2": "We support people affected by drugs, alcohol, gambling and other addictions, as well as their families. According to the association’s published documents, this work is provided free of charge.",
+      "facts": [
+        {
+          "k": "1986",
+          "v": "Founded in Lima, Peru"
+        },
+        {
+          "k": "2023",
+          "v": "Begins in Madrid"
+        },
+        {
+          "k": "Free",
+          "v": "No cost for our services"
+        },
+        {
+          "k": "626775",
+          "v": "Spain’s National Register of Associations"
+        }
+      ],
+      "cta": "Read our full story",
+      "caption": "The residential home in Quijorna (Madrid)."
+    },
+    "programs": {
+      "eyebrow": "Our work",
+      "title": [
+        "Close by, at every",
+        "step of the way."
+      ],
+      "intro": "A home to live in, someone to talk to, a family to hold up, and a steady presence in places few others reach.",
+      "items": [
+        {
+          "title": "Residential care",
+          "text": "Accommodation, meals, structured routines and healthy habits at the home in Quijorna.",
+          "anchor": "acogida"
+        },
+        {
+          "title": "Personal, emotional and spiritual support",
+          "text": "One-to-one and group sessions, with ongoing follow-up for each person.",
+          "anchor": "acompanamiento"
+        },
+        {
+          "title": "Family support",
+          "text": "82 family support sessions in 2025.",
+          "anchor": "familias"
+        },
+        {
+          "title": "Street outreach and prevention",
+          "text": "Direct contact where drugs are used, guidance and referral to other services.",
+          "anchor": "calle"
+        },
+        {
+          "title": "Training and reintegration",
+          "text": "Workshops on relapse prevention, social skills, basic English, music, catering and crafts.",
+          "anchor": "formacion"
+        }
+      ],
+      "cta": "See every programme"
+    },
+    "impact": {
+      "eyebrow": "2025 results",
+      "title": [
+        "Hope",
+        "turned into action."
+      ],
+      "intro": "Figures from the 2025 Annual Activity Report, signed by the association’s leadership. They refer to that year only.",
+      "note": "We never add these categories together: the same person may have taken part in more than one programme.",
+      "cta": "See impact and reports"
+    },
+    "history": {
+      "eyebrow": "Since 1986",
+      "title": [
+        "It began in",
+        "Barrios Altos, Lima."
+      ],
+      "text": "On 30 April 1986, Hogares Victoria — then called Centro Victoria — opened its doors in Barrios Altos, in central Lima, to support young people affected by alcohol and drugs. Almost forty years later, that work continues in several countries and, since 2023, in Madrid too.",
+      "founders": "Luis and Vangie Salazar, founders of Hogares Victoria International.",
+      "steps": [
+        {
+          "year": "1986",
+          "title": "Lima",
+          "text": "Centro Victoria is born in Barrios Altos."
+        },
+        {
+          "year": "38+ years",
+          "title": "The Americas",
+          "text": "The work spreads across South America, North America and parts of Central America."
+        },
+        {
+          "year": "2023",
+          "title": "Madrid",
+          "text": "Hogares Victoria begins its work in Spain."
+        },
+        {
+          "year": "2025",
+          "title": "Consolidation",
+          "text": "The home runs all year round: 38 people supported."
+        }
+      ],
+      "cta": "Read our history"
+    },
+    "stories": {
+      "eyebrow": "Stories",
+      "title": [
+        "Voices that have",
+        "walked this road."
+      ],
+      "intro": "Testimonies and interviews published by the organisation itself. Nothing here has been staged or recreated.",
+      "cta": "See all stories"
+    },
+    "involve": {
+      "eyebrow": "Get involved",
+      "title": [
+        "Your support can become",
+        "part of a new story."
+      ],
+      "text": "With your help we can keep offering a home, food, support and opportunities to people who need to start again.",
+      "donateCta": "Donate now",
+      "donateNote": "Payment is made on PayPal. This website never collects payment details.",
+      "ibanLabel": "Or by bank transfer",
+      "volunteerTitle": "I want to volunteer",
+      "volunteerText": "Join a street outreach round, help out at a workshop, cook a meal, drive the van. What matters is commitment, not expertise.",
+      "volunteerCta": "I want to volunteer",
+      "otherCta": "Other ways to help"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": [
+        "Questions",
+        "and answers."
+      ],
+      "intro": "If your question isn’t here, write to us or give us a call. We’ll take the time to answer.",
+      "cta": "Contact us",
+      "items": [
+        {
+          "q": "What does Hogares Victoria do?",
+          "a": "We are a non-profit association with a Christian identity. We welcome and support people struggling with addiction — drugs, alcohol, gambling and others — and their families: a residential home in Quijorna (Madrid), one-to-one and group sessions, outreach where drugs are used, workshops and support for reintegration."
+        },
+        {
+          "q": "How can I ask for guidance for myself or a relative?",
+          "a": "Call us on +34 647 672 300 or email info@hogaresvictoria.es. You can also use the form on the “I need help” page. You don’t need to have anything decided, and you don’t need to share medical details."
+        },
+        {
+          "q": "Is there any cost?",
+          "a": "According to the association’s published documents, our services are free. A place at the home depends on availability at any given time and each situation is considered individually."
+        },
+        {
+          "q": "Are you a medical centre or an emergency service?",
+          "a": "No. Hogares Victoria is not a healthcare provider and does not offer emergency care. When a situation calls for more specialised support, we refer people on: in 2025 we accompanied 22 people to the Betel Association. In an emergency, call 112."
+        },
+        {
+          "q": "What role does the Christian faith play?",
+          "a": "Faith is part of our identity and mission: counselling, discipleship and spiritual restoration are at the heart of the support we offer. If you’re unsure how that fits your situation, please feel free to ask us."
+        },
+        {
+          "q": "How can I help?",
+          "a": "You can donate via PayPal or bank transfer, volunteer, or propose a partnership as a company or organisation. Everything you need is on the “Get involved” page."
+        },
+        {
+          "q": "Where can I read your accounts and reports?",
+          "a": "On the “Impact and transparency” page we publish the full activity and financial reports for 2024 and 2025, signed by the association’s leadership."
+        }
+      ]
+    },
+    "closing": {
+      "title": [
+        "Hope is",
+        "something we",
+        "build together."
+      ],
+      "text": "Whether you are looking for help or want to offer it, the conversation starts here.",
+      "ctaHelp": "I need help",
+      "ctaJoin": "I want to help"
+    }
+  },
+  "impactMetrics": {
+    "residential": {
+      "label": "People supported in our homes",
+      "detail": "To overcome drug and alcohol addiction."
+    },
+    "outpatient": {
+      "label": "Participants in the outpatient programme",
+      "detail": "Named in the report as the “24-Hour Outpatient Programme at Victoria”."
+    },
+    "referred": {
+      "label": "People referred to the Betel Association",
+      "detail": "Cases of advanced addiction referred to a more specialised service."
+    },
+    "sessions": {
+      "label": "One-to-one and group sessions",
+      "detail": "The report says “more than”. 2025 breakdown: 355 group and 85 one-to-one."
+    },
+    "familySessions": {
+      "label": "Family support sessions",
+      "detail": "Support for relatives of people with addictions."
+    },
+    "campaigns": {
+      "label": "Awareness campaigns",
+      "detail": "On the dangers of alcohol, drugs and gambling."
+    },
+    "courses": {
+      "label": "Training courses",
+      "detail": "Focused on music, catering and crafts."
+    },
+    "completed": {
+      "label": "People trained after completing recovery",
+      "detail": "Course participants who had completed their recovery process, as worded in the report."
+    }
+  },
+  "videos": {
+    "play": "Play “{title}”",
+    "consent": "Playing the video will connect to YouTube (privacy-enhanced mode).",
+    "watchOnYoutube": "Watch on YouTube",
+    "published": "Published on YouTube · {date}",
+    "duration": "Length {duration}",
+    "dialogLabel": "Video: {title}",
+    "testimony": {
+      "title": "A life testimony",
+      "description": "A short film that, in its own words, shows “where Christ rescued our pastor from” — the personal origin of everything the association does in Madrid today. In Spanish."
+    },
+    "tbn": {
+      "title": "Pastor Alfredo Pedraza interviewed on TBN Spain",
+      "description": "An introduction to the ministry worldwide and its mission in Spain, recorded in the TBN Spain studio. In Spanish."
+    },
+    "presentation": {
+      "title": "Introducing Hogares Victoria International",
+      "description": "An overview of the international organisation the Spanish project belongs to. In Spanish."
+    },
+    "trailer": {
+      "title": "Hogares Victoria Spain — trailer",
+      "description": "A short summary of the team’s work in Madrid. In Spanish."
+    },
+    "benavente": {
+      "title": "Testimony in Plaza Benavente",
+      "description": "Filmed in Plaza de Jacinto Benavente, one of the street outreach points in central Madrid. In Spanish."
+    }
+  },
+  "help": {
+    "eyebrow": "I need help",
+    "title": [
+      "You don’t have to",
+      "face this alone."
+    ],
+    "intro": "If you are struggling with addiction, or supporting someone who is, you can talk to us. You don’t need to have anything prepared or decided.",
+    "callTitle": "Call us",
+    "callText": "The quickest way to reach us is by phone.",
+    "writeTitle": "Write to us",
+    "writeText": "If you’d rather write, use email or the form on this page.",
+    "emergencyTitle": "If it’s an emergency",
+    "emergencyText": "In a medical emergency or if a life is at immediate risk, call 112. It is the emergency number throughout Spain and works 24 hours a day. This form is not an emergency service.",
+    "whatTitle": "What Hogares Victoria is",
+    "whatText": "We are a non-profit association with a residential home in Quijorna (Madrid) and an office in the city. We support people affected by addiction and social vulnerability. According to the association’s published documents, our services are free.",
+    "offerTitle": "What we can offer",
+    "offer": [
+      "Listen to you, without judgement.",
+      "Explain how our residential programme works.",
+      "Support you with one-to-one and group sessions.",
+      "Offer guidance to your family as well.",
+      "Help with basic needs such as food or hygiene.",
+      "Refer you to a more specialised service if that’s what you need."
+    ],
+    "notTitle": "What we are not",
+    "notText": "We are not a healthcare provider or an emergency service. When a situation requires specialised professional care, we refer people on: in 2025 we accompanied 22 people to the Betel Association for this reason.",
+    "afterTitle": "What happens next",
+    "afterText": "We’ll get in touch to talk calmly about your situation and explain how the programme works. A place at the home depends on availability at the time and each case is considered individually.",
+    "formTitle": "Write to us",
+    "formIntro": "We only need what’s essential to reply. Please don’t include medical reports or health information: if we need to talk about that, we’ll do it with you directly.",
+    "familyTitle": "Writing about a relative?",
+    "familyText": "Addiction never affects just one person. We also support mothers, fathers, partners, children and siblings."
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": [
+      "An association",
+      "born of experience."
+    ],
+    "intro": "Hogares Victoria began in 1986 in a Lima neighbourhood and continues today in Madrid. In between lie almost four decades of people who chose to walk with others down the same road they had travelled themselves.",
+    "identity": {
+      "eyebrow": "Identity",
+      "title": "Who we are",
+      "p1": "The Hogares Victoria Association of Spain (Asociación Hogares Victoria de España) is a non-profit civil organisation with a Christian identity, listed in the National Register of Associations of Spain’s Ministry of the Interior (Section 1, no. 626775).",
+      "p2": "We provide residential care and holistic support for people struggling with addiction and social vulnerability. Our work covers guidance, prevention, recovery and reintegration, and is provided free of charge.",
+      "data": [
+        {
+          "k": "Tax ID (NIF)",
+          "v": "G56681133"
+        },
+        {
+          "k": "National Register",
+          "v": "Section 1 · no. 626775"
+        },
+        {
+          "k": "Locations",
+          "v": "Quijorna · Madrid"
+        },
+        {
+          "k": "Director",
+          "v": "Pastor Alfredo Pedraza Soriano"
+        }
+      ]
+    },
+    "origin": {
+      "eyebrow": "Origins",
+      "title": "Barrios Altos, 1986.",
+      "p1": "On 30 April 1986, Hogares Victoria — then called Centro Victoria — opened its doors in Barrios Altos, in central Lima, with a clear purpose: to restore lives and offer spiritual support to young people addicted to alcohol and drugs.",
+      "p2": "Over the years the organisation spread to countries across South America, North America and parts of Central America, earning recognition wherever it works. The association’s previous website mentioned “more than 100 homes worldwide”; we show that figure as an institutional statement awaiting update.",
+      "foundersTitle": "International founders",
+      "foundersText": "Luis and Vangie Salazar founded Hogares Victoria International, the organisation to which the Spanish project belongs."
+    },
+    "timeline": {
+      "eyebrow": "Timeline",
+      "title": "Documented milestones",
+      "items": [
+        {
+          "year": "1986",
+          "title": "Centro Victoria is born in Lima",
+          "text": "On 30 April, in Barrios Altos (central Lima), the work later known as Hogares Victoria begins."
+        },
+        {
+          "year": "1986 — today",
+          "title": "The work spreads",
+          "text": "Over almost four decades, the organisation reaches South America, North America and parts of Central America."
+        },
+        {
+          "year": "2023",
+          "title": "Arrival in Madrid",
+          "text": "Work begins in Spain. The 2025 financial report puts the association’s presence in Madrid at two and a half years."
+        },
+        {
+          "year": "2024",
+          "title": "First documented year",
+          "text": "An office on Avenida de Badajoz all year; the accounts also record the first months’ rent for the residential home at Calle Real 31, Quijorna."
+        },
+        {
+          "year": "2025",
+          "title": "Consolidation",
+          "text": "The residential home runs continuously all year: 38 people supported and more than 420 one-to-one and group sessions."
+        }
+      ]
+    },
+    "spain": {
+      "eyebrow": "Spain",
+      "title": "Madrid, since 2023.",
+      "p1": "The Spanish project brings together residential care, prevention, community outreach and reintegration. It works across the Madrid region, with a particular focus on places marked by active drug use and social exclusion.",
+      "p2": "The association has two locations: the residential home in Quijorna, where the programme takes place, and an office in Madrid for management, coordination and external enquiries."
+    },
+    "mission": {
+      "eyebrow": "Purpose",
+      "missionTitle": "Mission",
+      "missionText": "To walk alongside those fighting addiction with holistic support, love and hope in Christ. Through counselling, discipleship and spiritual restoration, we help them find a new purpose and become agents of change for their families and communities.",
+      "visionTitle": "Vision",
+      "visionText": "To be a home where every person finds the support, hope and love of Christ they need to restore their life and start again.",
+      "goalTitle": "Aspiration",
+      "goalText": "To expand our network of homes in Spain and Europe to reach those most in need, providing physical and spiritual support and teaching values and principles that help people fully return to family and society.",
+      "goalNote": "This is a goal for the future, not an existing network in Europe."
+    },
+    "principles": {
+      "eyebrow": "How we work",
+      "title": "The principles behind our model",
+      "intro": "This is how the 2025 Activity Report describes the way the home works.",
+      "items": [
+        {
+          "title": "Dignity",
+          "text": "Upholding the dignity of every person: no one is reduced to their addiction."
+        },
+        {
+          "title": "Independence",
+          "text": "Rebuilding the ability to sustain one’s own life, step by step."
+        },
+        {
+          "title": "Living together",
+          "text": "A home with routines, shared meals and shared responsibilities."
+        },
+        {
+          "title": "Shared responsibility",
+          "text": "We walk alongside, we don’t take over: each person owns their process."
+        },
+        {
+          "title": "Close support",
+          "text": "Personal attention in a shared living environment."
+        },
+        {
+          "title": "Restoration",
+          "text": "Personal, social and spiritual, with reintegration into the community in view."
+        }
+      ]
+    },
+    "faith": {
+      "eyebrow": "Our faith",
+      "title": "Where this way of seeing comes from",
+      "text": "Hogares Victoria is a Christian organisation. That faith is why we believe no life is lost and why the door stays open. Two Bible passages have accompanied the association since its first website.",
+      "verse1": "For he shall deliver the needy when he crieth; the poor also, and him that hath no helper.",
+      "verse1Ref": "Psalm 72:12 (KJV)",
+      "verse2": "He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill.",
+      "verse2Ref": "1 Samuel 2:8 (KJV)"
+    },
+    "recognition": {
+      "eyebrow": "Recognition",
+      "title": "What others have recognised",
+      "congressTitle": "Congress of the Republic of Peru",
+      "congressText": "The Second Vice-President of the Peruvian Congress, Digna Calle Lobatón, honoured 23 Hogares Victoria pastors for more than 30 years of uninterrupted missionary and social work in the country.",
+      "congressQuote": "You are a living testimony, proof that we can always move forward hand in hand with God.",
+      "congressQuoteSource": "The congresswoman’s words at the ceremony, as published on the association’s official website (translated)",
+      "chorrillosTitle": "Chorrillos (Lima, Peru)",
+      "chorrillosText": "Recognition from the Chorrillos local council (Peru) to our pastor in Spain, Alfredo Pedraza.",
+      "dateNote": "The documents available record these ceremonies, but not their exact dates."
+    },
+    "team": {
+      "eyebrow": "Team",
+      "title": "Leadership in Spain",
+      "name": "Pastor Alfredo Pedraza Soriano",
+      "role": "Director, Hogares Victoria Association of Spain",
+      "text": "He signs the association’s activity and financial reports and is the project’s point of reference in Spain. He is joined by a responsible team and committed volunteers — “a key element in the sustainability of the project”, according to the 2025 report."
+    },
+    "cta": {
+      "title": "Here is what all this looks like day to day.",
+      "work": "See our work",
+      "impact": "See our impact"
+    }
+  },
+  "work": {
+    "eyebrow": "Our work",
+    "title": [
+      "Seven ways",
+      "of walking alongside."
+    ],
+    "intro": "It isn’t a single programme: it’s a series of supports that adapts to where each person is. This is what our activity reports record.",
+    "indexLabel": "Programmes",
+    "includes": "What it includes",
+    "forWhom": "Who it’s for",
+    "programs": {
+      "acogida": {
+        "title": "Residential care",
+        "text": "The heart of our work is the residential programme at the home in Quijorna. The model is built on living together, shared responsibility and close support.",
+        "list": [
+          "Accommodation and meals.",
+          "Individual support.",
+          "Structured routines.",
+          "Healthy habits and personal responsibility.",
+          "Emotional and spiritual support.",
+          "Preparation for social reintegration."
+        ],
+        "forWhom": "People facing addiction who agree to take part in a model of living together, shared responsibility and close support.",
+        "note": "Places are limited and availability changes. The best first step is to talk to us."
+      },
+      "acompanamiento": {
+        "title": "Personal support",
+        "text": "Guidance and follow-up throughout the process. Our reports record these as one-to-one and group sessions — more than 420 in 2025 — and as an outpatient programme.",
+        "list": [
+          "One-to-one guidance and follow-up sessions.",
+          "Self-help and mutual support groups.",
+          "Counselling and spiritual support.",
+          "Ongoing monitoring of each person’s progress."
+        ],
+        "forWhom": "People going through recovery, whether or not they live at the home.",
+        "note": "The reports use the word “therapy” for these sessions. This is social, educational and spiritual support; it does not replace professional healthcare or psychological care."
+      },
+      "calle": {
+        "title": "Street outreach and prevention",
+        "text": "Part of our work happens outside the home: in parks, stations and camps where drugs are actively used. The aim is to be there, to listen and to leave a door open.",
+        "list": [
+          "Direct contact where drugs are used.",
+          "Guidance and referral to services.",
+          "Awareness and prevention.",
+          "Food, water and hygiene products."
+        ],
+        "placesTitle": "Areas where we have worked",
+        "places": [
+          "Plaza de Jacinto Benavente",
+          "San Cristóbal",
+          "Villaverde Alto",
+          "Calle Bascuñuelos",
+          "Parque El Paraíso (Simancas)",
+          "Ópera"
+        ],
+        "note": "Locations documented in the 2024 and 2025 reports. They are not permanent drop-in points: to ask for help, phoning is the most direct way."
+      },
+      "familias": {
+        "title": "Family support",
+        "text": "Addiction never affects just one person. That’s why we hold dedicated sessions to help relatives understand and cope with a loved one’s addiction: 82 of them in 2025.",
+        "list": [
+          "Support and guidance sessions for relatives.",
+          "Workshops for families affected by addiction.",
+          "Support for rebuilding family life."
+        ],
+        "forWhom": "Mothers, fathers, partners, children, siblings and anyone close to someone going through addiction."
+      },
+      "formacion": {
+        "title": "Training and personal growth",
+        "text": "Workshops give shape to the day, rebuild confidence and, in some cases, open a door to work. Three training courses ran in 2025.",
+        "list": [
+          "Relapse prevention.",
+          "Social skills and managing emotions.",
+          "Self-esteem.",
+          "Basic English classes.",
+          "Music, catering and crafts.",
+          "Group learning activities."
+        ],
+        "note": "Workshops as listed in the 2024 and 2025 reports. What’s on offer depends on the period and the resources available."
+      },
+      "reinsercion": {
+        "title": "Social reintegration",
+        "text": "Reintegration isn’t only about finding a job: it’s about independence, keeping a routine, rebuilding relationships and feeling part of a place again.",
+        "list": [
+          "Personal independence and everyday life skills.",
+          "Rebuilding family and social ties.",
+          "Recreational and community activities.",
+          "Preparing for life after the home."
+        ],
+        "forWhom": "People who are progressing in their process and preparing to leave the residential programme."
+      },
+      "necesidades": {
+        "title": "Help with basic needs",
+        "text": "Before any process begins, some needs can’t wait. The 2025 report records the practical support the association provides on an ongoing basis, partly sustained by food donations.",
+        "list": [
+          "Food.",
+          "Hygiene products.",
+          "Transport to medical and administrative appointments."
+        ]
+      }
+    },
+    "cta": {
+      "title": "Do you think we could help?",
+      "text": "You don’t need to have anything decided. A call or an email is enough to start talking.",
+      "button": "I need help"
+    }
+  },
+  "storiesPage": {
+    "eyebrow": "Stories",
+    "title": [
+      "In the words of",
+      "those who lived it."
+    ],
+    "intro": "Real material, published by the organisation itself on its official YouTube channel. No staged testimonies and no quotes attributed to people who didn’t say them.",
+    "featured": "Featured",
+    "allTitle": "All videos",
+    "channel": "Official YouTube channel",
+    "momentsEyebrow": "Moments",
+    "momentsTitle": "Life at the home, in pictures",
+    "momentsIntro": "Photographs provided by the association. We protect the identity of people supported in vulnerable situations.",
+    "aboutTitle": "About this material",
+    "aboutText": "All five videos come from the association’s official channel and were published or linked on its previous website. We verified their titles and authorship before including them.",
+    "privacyTitle": "Playback and privacy",
+    "privacyText": "Videos don’t load until you choose to play them. When you do, your browser connects to YouTube in privacy-enhanced mode and that service’s terms apply.",
+    "ctaTitle": "What if the next story were yours?",
+    "ctaText": "If you are struggling with addiction, or supporting someone who is, we can talk."
+  },
+  "impactPage": {
+    "eyebrow": "Impact and transparency",
+    "title": [
+      "Clear accounts,",
+      "work in plain sight."
+    ],
+    "intro": "We publish our full activity and financial reports. They are summarised here, and the original documents can be downloaded in full (in Spanish).",
+    "resultsEyebrow": "Results",
+    "resultsTitle": "2025 results",
+    "whyTitle": "Why we don’t add these figures up",
+    "whyText": "The people supported at the homes, those in the outpatient programme and those referred to other services may partly be the same people. Adding them together would produce a total that isn’t real.",
+    "source2025": "Source: 2025 Annual Activity Report. Figures for that year only, not cumulative.",
+    "compareEyebrow": "Comparison",
+    "compareTitle": "2024 and 2025, side by side",
+    "compareIntro": "Two consecutive years, each with its own figures.",
+    "activity": "Activity",
+    "discrepancyTitle": "A discrepancy we won’t hide",
+    "discrepancyText": "The 2024 report refers to “more than 280 sessions”, but its own breakdown (260 group and 60 one-to-one) adds up to 320. We show the report’s literal wording until the association confirms the correct figure.",
+    "economyEyebrow": "Finances",
+    "economyTitle": "Where every euro comes from, and where it goes",
+    "economyIntro": "2025 financial year, according to the financial report signed by the leadership.",
+    "income": "Income",
+    "expenses": "Expenses",
+    "surplus": "Surplus",
+    "incomeBreakdown": "Sources of income, 2025",
+    "expenseBreakdown": "How the money was spent, 2025",
+    "incomeLines": {
+      "keyrings": "Sale of keyrings (workshops)",
+      "donations": "Donations",
+      "parent": "Transfers from the parent organisation (Peru)",
+      "fees": "Membership fees",
+      "grants": "Public grants"
+    },
+    "expenseLines": {
+      "rentHome": "Rent for the residential home (Quijorna)",
+      "rentOffice": "Rent for the office (Av. de Badajoz)",
+      "van": "Van (purchase and insurance)",
+      "utilities": "Utilities for both locations",
+      "transport": "Public transport passes",
+      "food": "Food shopping",
+      "cleaning": "Cleaning supplies",
+      "outreach": "Outreach where drugs are used",
+      "workshops": "Prevention and English workshops",
+      "office": "Office supplies"
+    },
+    "economy2024": "In 2024: income of {income}, expenses of {expenses} and a surplus of {surplus}. There were no public grants that year either.",
+    "fundingTitle": "How the association is funded",
+    "fundingText": "Its main source is private generosity: donations, membership fees and the sale of keyrings made in the workshops, together with transfers from the parent organisation in Peru. Neither of the two published years records any public grant.",
+    "docsEyebrow": "Documents",
+    "docsTitle": "Official reports",
+    "docsIntro": "The complete documents, exactly as signed by the association’s leadership. In Spanish.",
+    "docActivity": "Activity Report {year}",
+    "docEconomic": "Financial Report {year}",
+    "docMeta": "PDF · {size} MB · Spanish",
+    "ctaTitle": "You can help sustain this.",
+    "ctaText": "Every euro that comes in appears in the following year’s report.",
+    "ctaButton": "Get involved"
+  },
+  "donate": {
+    "eyebrow": "Get involved",
+    "title": [
+      "Keeping a home open",
+      "is something you can share."
+    ],
+    "intro": "In 2025, all of the association’s work in Madrid ran on €37,730.96, with no public grants: only members, donors and what the workshops produce.",
+    "waysLabel": "Ways to help",
+    "paypal": {
+      "title": "Donate via PayPal",
+      "text": "The button opens the donation page published by the association. Payment takes place entirely on PayPal: this website never collects or stores any payment details.",
+      "button": "Donate with PayPal"
+    },
+    "transfer": {
+      "title": "Bank transfer",
+      "text": "If you’d rather donate from your bank, these are the details published by the association.",
+      "holder": "Account holder",
+      "bank": "Bank",
+      "iban": "IBAN",
+      "bic": "BIC / SWIFT",
+      "concept": "If you’d like us to thank you or send a receipt, add your name to the transfer reference and email info@hogaresvictoria.es.",
+      "recurringTitle": "A regular gift?",
+      "recurringText": "You can set up a standing order from your own bank using these details. We don’t offer automatic subscriptions yet."
+    },
+    "whereTitle": "Where your donation goes",
+    "whereText": "Most of the budget covers the essentials: rent for the home and the office, utilities, food, transport and workshops. The full breakdown is in the financial report.",
+    "stats": [
+      {
+        "k": "€0",
+        "v": "Public grants received in 2025"
+      },
+      {
+        "k": "€37,730.96",
+        "v": "Total spending in 2025"
+      },
+      {
+        "k": "€15,600",
+        "v": "Annual rent for the residential home"
+      }
+    ],
+    "volunteerTitle": "Become a volunteer",
+    "volunteerText": "Your time counts too. Accompanying, cooking, driving, teaching: tell us what you can bring.",
+    "volunteerCta": "I want to volunteer",
+    "inKindTitle": "Food, supplies or services",
+    "inKindText": "If you’d like to give food, supplies or services, please write to us first so we can make sure it’s what’s needed at the time.",
+    "institutionalTitle": "Companies and organisations",
+    "institutionalText": "Companies, organisations and public bodies who would like to get to know the project or work with us.",
+    "institutionalCta": "Write to us",
+    "taxTitle": "Tax relief",
+    "taxText": "Tax relief on donations depends on each organisation’s tax status. We can’t yet confirm the association’s status, so we’d rather not make any claim. Write to us and we’ll look into it with you.",
+    "seeReports": "See all reports"
+  },
+  "volunteer": {
+    "eyebrow": "Volunteer",
+    "title": [
+      "Your time can",
+      "change lives too."
+    ],
+    "intro": "Much of what happens at Hogares Victoria is carried by volunteers. The 2025 report puts it plainly: committed volunteers are a key element in the sustainability of the project.",
+    "whatTitle": "What taking part means",
+    "whatText": "Volunteering here is very practical: joining a street outreach round, helping at a workshop, running an errand, driving the van, cooking a meal, simply spending time. You don’t need to be a specialist. You need to be reliable and respectful.",
+    "areas": [
+      "Street outreach",
+      "Workshops",
+      "Cooking and food",
+      "Driving",
+      "Errands and accompaniment",
+      "Something else"
+    ],
+    "expectTitle": "What you can expect from us",
+    "expect": [
+      "We’ll reply and talk with you before anything else.",
+      "We’ll explain each activity and what’s expected of you.",
+      "We won’t put you in a situation you’re not ready for.",
+      "We’ll respect the time you actually have."
+    ],
+    "formTitle": "Tell us about yourself",
+    "formIntro": "Fill in the form and we’ll write back. If you’d rather call, the number is right here."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": [
+      "Let’s talk."
+    ],
+    "intro": "To ask for help, offer it, or ask anything about the association.",
+    "helpBoxTitle": "Looking for help for yourself or someone close?",
+    "helpBoxText": "We have a page designed for exactly that, with everything worth knowing before you call.",
+    "formTitle": "Write to us",
+    "formIntro": "We’ll reply to the email or phone number you give us.",
+    "placesTitle": "Where we are",
+    "home": "Residential home",
+    "office": "Office",
+    "placesNote": "Addresses as they appear in the association’s documents. Before visiting in person, please call or write to arrange it.",
+    "dataTitle": "Organisation details",
+    "data": {
+      "name": "Name",
+      "nif": "Tax ID (NIF)",
+      "registry": "National Register of Associations",
+      "registryValue": "Section 1, number 626775",
+      "director": "Director",
+      "directorValue": "Pastor Alfredo Pedraza Soriano"
+    },
+    "channel": "YouTube"
+  },
+  "forms": {
+    "required": "Required",
+    "optional": "optional",
+    "fields": {
+      "forWhom": "Who are you writing for?",
+      "forWhomMe": "Myself",
+      "forWhomOther": "Someone else",
+      "forWhomPro": "I’m a professional from another organisation",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Town or area",
+      "message": "Message",
+      "messageHelpPlaceholder": "Tell us whatever you’d like. No medical details needed.",
+      "messagePlaceholder": "How can we help?",
+      "reason": "Reason",
+      "reasons": {
+        "info": "I need information",
+        "collaborate": "I want to help",
+        "donations": "Donations",
+        "institutional": "Organisations and partnerships",
+        "press": "Press and media",
+        "other": "Something else"
+      },
+      "availability": "Availability",
+      "availabilityPlaceholder": "For example: weekday evenings, Saturday mornings…",
+      "interests": "How would you like to help?",
+      "consent": "I have read and accept the <link>privacy policy</link>.",
+      "consentHint": "We’ll only use your details to reply to you.",
+      "honeypot": "Leave this field empty"
+    },
+    "contactHint": "Please give at least an email or a phone number so we can reply.",
+    "submit": {
+      "help": "Send message",
+      "contact": "Send message",
+      "volunteer": "Send application"
+    },
+    "sending": "Sending…",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number.",
+      "tooShort": "Please write at least {min} characters.",
+      "tooLong": "Maximum {max} characters.",
+      "consent": "We need your consent in order to reply.",
+      "contactMethod": "Please give an email or a phone number so we can reply.",
+      "summary": "Please check the highlighted fields before sending."
+    },
+    "status": {
+      "success": "Message sent. Thank you — we’ll get back to you as soon as we can.",
+      "successVolunteer": "Application sent. Thank you for offering your time — we’ll be in touch soon.",
+      "notConfigured": "Automatic form sending isn’t switched on for this website yet, so your message has NOT been sent. You can send it from your own email with the button below, or call us on {phone}.",
+      "openMail": "Open in my email",
+      "rateLimited": "You’ve sent several messages in a row. Please wait a few minutes or email {email}.",
+      "failed": "Your message couldn’t be sent because of a technical error. Please try again or email {email}.",
+      "network": "We couldn’t reach the server. Check your connection or email {email}."
+    }
+  },
+  "footer": {
+    "tagline": "A non-profit association devoted to welcoming, guiding and supporting people affected by addiction and social vulnerability.",
+    "motto": "We have lived it. We have suffered it. We have overcome it.",
+    "navTitle": "Explore",
+    "helpTitle": "Help and contact",
+    "supportTitle": "Get involved",
+    "legalTitle": "Legal",
+    "legalData": "National Register of Associations, Section 1, no. 626775 · Tax ID G56681133",
+    "rights": "© {year} Asociación Hogares Victoria de España.",
+    "photos": "Photographs provided by the association. We protect the identity of the people we support.",
+    "emergency": "Emergencies: 112",
+    "follow": "Follow us"
+  },
+  "legal": {
+    "updated": "4 November 2026",
+    "notice": {
+      "title": "Legal notice",
+      "sections": [
+        {
+          "h": "Owner of the website",
+          "p": "In accordance with Spanish Law 34/2002 on Information Society Services and Electronic Commerce, this website is owned by the Asociación Hogares Victoria de España, tax ID G56681133, listed in the National Register of Associations of the Ministry of the Interior, Section 1, number 626775, with its registered address at Calle Real 31, Quijorna (Madrid). Phone: +34 647 672 300. Email: info@hogaresvictoria.es."
+        },
+        {
+          "h": "Purpose",
+          "p": "This website provides information about the association’s work and allows visitors to contact it, ask for guidance, offer to volunteer and make donations through third-party providers."
+        },
+        {
+          "h": "Terms of use",
+          "p": "By using this website you accept these terms. Users agree to make appropriate use of the content and not to use it for unlawful purposes or in ways that harm others."
+        },
+        {
+          "h": "Intellectual property",
+          "p": "The text, logo and photographs on this website belong to the Asociación Hogares Victoria de España or are used with its permission. They may not be reproduced without prior consent. Bible quotations in English are from the King James Version."
+        },
+        {
+          "h": "External links",
+          "p": "This website links to third-party services such as PayPal and YouTube. The association is not responsible for the content or privacy policies of those services."
+        },
+        {
+          "h": "Accuracy of information",
+          "p": "Information about programmes, activities and results comes from the association’s official reports. The availability of the services described depends on the resources available at any given time. This website does not provide healthcare or emergency services."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "sections": [
+        {
+          "h": "Data controller",
+          "p": "Asociación Hogares Victoria de España, tax ID G56681133, Calle Real 31, Quijorna (Madrid). Contact: info@hogaresvictoria.es."
+        },
+        {
+          "h": "What we collect",
+          "p": "Only what you choose to provide in the help, contact and volunteering forms: name, email, phone if given, town, reason for contact, availability and the content of your message. This website does not build advertising or behavioural profiles."
+        },
+        {
+          "h": "Health information",
+          "p": "We do not ask for medical or health information through this website, and we ask you not to include it in the forms. If we need to discuss anything of that kind, we will do so with you directly."
+        },
+        {
+          "h": "How we use it",
+          "p": "Only to respond to your request and, where relevant, to stay in touch about it. We do not share your data with third parties or use it to send you marketing."
+        },
+        {
+          "h": "Legal basis",
+          "p": "The consent you give when you submit a form."
+        },
+        {
+          "h": "How long we keep it",
+          "p": "For as long as needed to deal with your request and then for any legally required period, after which it is deleted."
+        },
+        {
+          "h": "Your rights",
+          "p": "You can request access to, correction, deletion, restriction or portability of your data, or object to its processing, by writing to info@hogaresvictoria.es. You may also lodge a complaint with the Spanish Data Protection Agency (www.aepd.es)."
+        },
+        {
+          "h": "Service providers",
+          "p": "The website is hosted on Vercel. Form messages are delivered by email through a transactional email provider. Donations are processed by PayPal as an independent controller. Videos are hosted on YouTube and only load when you choose to play them."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie policy",
+      "sections": [
+        {
+          "h": "Our own cookies",
+          "p": "This website uses a single technical cookie (“NEXT_LOCALE”) to remember your chosen language. It is necessary for the site to work and does not require consent."
+        },
+        {
+          "h": "Third-party services",
+          "p": "YouTube videos do not load automatically: they only connect to YouTube, in privacy-enhanced mode (youtube-nocookie.com), when you press play. At that point YouTube may store information in your browser under its own policy."
+        },
+        {
+          "h": "Analytics",
+          "p": "This website does not use analytics or advertising trackers. If any are added in future, a consent system compliant with the law will be put in place first."
+        },
+        {
+          "h": "Managing cookies",
+          "p": "You can delete or block cookies in your browser settings. Doing so won’t stop you using this website, although your language choice will no longer be remembered between visits."
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page doesn’t exist.",
+    "text": "The link may be out of date or the address mistyped. If you were looking for help, it’s one click away.",
+    "help": "I need help",
+    "home": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong.",
+    "text": "An unexpected error occurred while loading this page. You can try again or call us directly.",
+    "retry": "Try again"
+  }
+}

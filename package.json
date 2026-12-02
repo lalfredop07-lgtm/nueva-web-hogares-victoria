@@ -1,0 +1,42 @@
+{
+  "name": "hogares-victoria-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web institucional bilingüe (ES/EN) de la Asociación Hogares Victoria de España",
+  "scripts": {
+    "dev": "next dev --port 5000",
+    "build": "next build",
+    "start": "next start --port 5000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "images": "node scripts/optimize-images.mjs",
+    "qa:screens": "node scripts/qa-screens.mjs",
+    "qa:links": "node scripts/qa-links.mjs",
+    "qa:motion": "node scripts/qa-motion.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@gsap/react": "2.1.2",
+    "gsap": "3.15.1",
+    "lenis": "1.3.27",
+    "next": "16.4.5",
+    "next-intl": "4.14.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.4",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.5",
+    "playwright-core": "1.64.1",
+    "sharp": "0.34.5",
+    "tailwindcss": "4.3.4",
+    "typescript": "5.9.3"
+  }
+}

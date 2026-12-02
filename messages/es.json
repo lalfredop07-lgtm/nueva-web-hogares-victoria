@@ -1,0 +1,1064 @@
+{
+  "meta": {
+    "siteName": "Hogares Victoria",
+    "titleTemplate": "%s · Hogares Victoria",
+    "defaultTitle": "Hogares Victoria · Acogida y acompañamiento ante las adicciones",
+    "defaultDescription": "Asociación sin ánimo de lucro que acompaña en Madrid a personas afectadas por las adicciones y a sus familias: acogida residencial, orientación, prevención y reinserción.",
+    "ogAlt": "Hogares Victoria — Todos merecemos una segunda oportunidad",
+    "pages": {
+      "home": {
+        "title": "Hogares Victoria · Todos merecemos una segunda oportunidad",
+        "description": "Acogida residencial, acompañamiento y esperanza para personas que afrontan las adicciones y para sus familias. Asociación sin ánimo de lucro en Madrid."
+      },
+      "help": {
+        "title": "Necesito ayuda",
+        "description": "Si estás pasando por una adicción, o acompañas a alguien que la vive, puedes hablar con nosotros. Teléfono, correo y formulario de primer contacto."
+      },
+      "about": {
+        "title": "Quiénes somos",
+        "description": "Nacimos en Lima en 1986 y desde 2023 trabajamos en Madrid. Historia, misión, visión, principios y reconocimientos de Hogares Victoria."
+      },
+      "work": {
+        "title": "Nuestra labor",
+        "description": "Acogida residencial, acompañamiento personal, intervención en calle, apoyo a familias, formación, reinserción y cobertura de necesidades básicas."
+      },
+      "stories": {
+        "title": "Historias",
+        "description": "Testimonios, entrevistas y vídeos publicados por Hogares Victoria en su canal oficial."
+      },
+      "impact": {
+        "title": "Impacto y transparencia",
+        "description": "Resultados de 2024 y 2025, cuentas anuales y memorias oficiales descargables de la Asociación Hogares Victoria de España."
+      },
+      "donate": {
+        "title": "Colabora y dona",
+        "description": "Dona por PayPal o transferencia, hazte voluntario o colabora como entidad. Así se sostiene Hogares Victoria."
+      },
+      "volunteer": {
+        "title": "Voluntariado",
+        "description": "Tu tiempo también puede cambiar vidas. Cuéntanos quién eres y cómo te gustaría colaborar con Hogares Victoria."
+      },
+      "contact": {
+        "title": "Contacto",
+        "description": "Teléfono, correo, direcciones y formulario de contacto de la Asociación Hogares Victoria de España."
+      },
+      "legalNotice": {
+        "title": "Aviso legal",
+        "description": "Aviso legal del sitio web de la Asociación Hogares Victoria de España."
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "description": "Cómo trata la Asociación Hogares Victoria de España los datos que facilitas en esta web."
+      },
+      "cookies": {
+        "title": "Política de cookies",
+        "description": "Qué cookies utiliza este sitio web y cómo gestionarlas."
+      },
+      "notFound": {
+        "title": "Página no encontrada"
+      }
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Quiénes somos",
+    "work": "Nuestra labor",
+    "stories": "Historias",
+    "impact": "Impacto",
+    "getInvolved": "Colabora",
+    "contact": "Contacto",
+    "help": "Necesito ayuda",
+    "helpShort": "Ayuda",
+    "donate": "Donar",
+    "volunteer": "Voluntariado",
+    "transparency": "Transparencia",
+    "skip": "Saltar al contenido principal",
+    "mainNav": "Navegación principal",
+    "mobileNav": "Menú",
+    "openMenu": "Abrir el menú",
+    "closeMenu": "Cerrar el menú",
+    "language": "Idioma",
+    "switchTo": "Cambiar a {language}",
+    "langEs": "Español",
+    "langEn": "English",
+    "home_aria": "Hogares Victoria — inicio",
+    "callUs": "Llámanos",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "common": {
+    "opensNewTab": "(se abre en una pestaña nueva)",
+    "readMore": "Leer más",
+    "learnMore": "Saber más",
+    "seeProgram": "Ver el programa",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "address": "Dirección",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copiedIban": "IBAN copiado al portapapeles",
+    "copyFailed": "No se pudo copiar. Selecciona el texto manualmente.",
+    "source": "Fuente",
+    "year": "Año",
+    "openMap": "Ver en el mapa",
+    "download": "Descargar",
+    "pdf": "PDF",
+    "scroll": "Desliza",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "close": "Cerrar",
+    "backHome": "Volver al inicio",
+    "draftLegal": "Texto pendiente de revisión jurídica",
+    "draftLegalText": "Este documento se ha redactado con la información disponible, pero todavía no ha sido revisado ni aprobado por un asesor jurídico. No debe considerarse un texto legal definitivo.",
+    "lastUpdated": "Última actualización · {date}",
+    "cursorView": "Ver",
+    "cursorPlay": "Ver vídeo",
+    "cursorPdf": "Abrir PDF",
+    "marquee": [
+      "Acogida",
+      "Acompañamiento",
+      "Familias",
+      "Esperanza",
+      "Restauración",
+      "Nuevas oportunidades"
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Asociación Hogares Victoria · España",
+      "line1": "Todos merecemos",
+      "line2": "una segunda",
+      "line3": "oportunidad.",
+      "subtitle": "En Hogares Victoria acompañamos a personas que afrontan las adicciones, ofreciendo acogida, orientación y esperanza para comenzar de nuevo.",
+      "ctaHelp": "Necesito ayuda",
+      "ctaWork": "Conoce nuestra labor"
+    },
+    "bridge": {
+      "helpEyebrow": "¿Lo vives tú o alguien cercano?",
+      "helpTitle": "Habla con nosotros",
+      "helpText": "No necesitas tener nada decidido. Una llamada basta para empezar.",
+      "helpCta": "Ver cómo pedir ayuda",
+      "donateEyebrow": "Sin subvenciones públicas en 2025",
+      "donateTitle": "Sostén un hogar",
+      "donateText": "Toda esta labor se financia con socios, donantes y la artesanía de los talleres.",
+      "donateCta": "Hacer una donación"
+    },
+    "purpose": {
+      "eyebrow": "Lo que hacemos",
+      "title": "Un lugar para empezar de nuevo.",
+      "text": "Bienvenido. Si has llegado hasta aquí, quizás estás buscando una salida, una segunda oportunidad o simplemente alguien que te escuche sin juzgarte. En Hogares Victoria ese lugar existe.",
+      "items": [
+        {
+          "title": "Acogida",
+          "text": "Un hogar en Quijorna (Madrid) con alojamiento, manutención y rutinas compartidas mientras se reconstruye todo lo demás."
+        },
+        {
+          "title": "Acompañamiento",
+          "text": "Sesiones individuales y grupales, apoyo emocional y espiritual, y orientación también para las familias."
+        },
+        {
+          "title": "Nuevas oportunidades",
+          "text": "Talleres, formación y preparación para volver a la vida familiar, social y laboral con autonomía."
+        }
+      ]
+    },
+    "manifesto": {
+      "eyebrow": "Nuestro lema",
+      "lines": [
+        "Lo hemos vivido.",
+        "Lo hemos sufrido.",
+        "Lo hemos vencido."
+      ],
+      "quote": "Somos personas que hemos pasado por el dolor de la adicción y hemos encontrado restauración. Sabemos lo que se siente, y por eso abrimos nuestras puertas con amor.",
+      "quoteSource": "Texto de bienvenida de la asociación",
+      "note": "Es el lema de la institución y resume su origen: una obra levantada por personas que conocen la adicción desde dentro."
+    },
+    "about": {
+      "eyebrow": "Quiénes somos",
+      "title": [
+        "Un hogar puede ser",
+        "el comienzo de",
+        "una nueva historia."
+      ],
+      "p1": "Hogares Victoria es una asociación civil sin ánimo de lucro y de identidad cristiana, dedicada a la acogida residencial y al acompañamiento integral de personas con problemas de adicción y en situación de vulnerabilidad social.",
+      "p2": "Acompañamos a personas afectadas por las drogas, el alcohol, la ludopatía y otras adicciones, y también a sus familias. Según la documentación publicada por la asociación, este trabajo se realiza de forma gratuita.",
+      "facts": [
+        {
+          "k": "1986",
+          "v": "Nace en Lima, Perú"
+        },
+        {
+          "k": "2023",
+          "v": "Comienza en Madrid"
+        },
+        {
+          "k": "Gratuito",
+          "v": "Servicios sin coste"
+        },
+        {
+          "k": "626775",
+          "v": "Registro Nacional de Asociaciones"
+        }
+      ],
+      "cta": "Nuestra historia completa",
+      "caption": "El hogar de acogida, Quijorna (Madrid)."
+    },
+    "programs": {
+      "eyebrow": "Nuestra labor",
+      "title": [
+        "Cerca, en cada",
+        "etapa del camino."
+      ],
+      "intro": "Un hogar donde vivir, alguien con quien hablar, una familia a la que sostener y una presencia constante en los lugares donde casi nadie llega.",
+      "items": [
+        {
+          "title": "Acogida residencial",
+          "text": "Alojamiento, manutención, rutinas estructuradas y hábitos saludables en el hogar de Quijorna.",
+          "anchor": "acogida"
+        },
+        {
+          "title": "Acompañamiento personal, emocional y espiritual",
+          "text": "Sesiones individuales y grupales, y seguimiento continuo del proceso de cada persona.",
+          "anchor": "acompanamiento"
+        },
+        {
+          "title": "Apoyo a familias",
+          "text": "82 sesiones de acompañamiento familiar en 2025.",
+          "anchor": "familias"
+        },
+        {
+          "title": "Prevención e intervención en la calle",
+          "text": "Contacto directo en lugares de consumo, orientación y derivación a recursos.",
+          "anchor": "calle"
+        },
+        {
+          "title": "Formación y reinserción",
+          "text": "Talleres de prevención de recaídas, habilidades sociales, inglés básico, música, hostelería y manualidades.",
+          "anchor": "formacion"
+        }
+      ],
+      "cta": "Conoce todos los programas"
+    },
+    "impact": {
+      "eyebrow": "Resultados 2025",
+      "title": [
+        "La esperanza",
+        "se convierte en acción."
+      ],
+      "intro": "Cifras de la Memoria Anual de Actividades 2025, firmada por la dirección de la asociación. Corresponden solo a ese ejercicio.",
+      "note": "No sumamos estas categorías entre sí: una misma persona puede haber participado en más de un programa.",
+      "cta": "Ver impacto y memorias"
+    },
+    "history": {
+      "eyebrow": "Desde 1986",
+      "title": [
+        "Empezó en",
+        "Barrios Altos, Lima."
+      ],
+      "text": "El 30 de abril de 1986, Hogares Victoria —entonces Centro Victoria— abrió sus puertas en Barrios Altos, en el Cercado de Lima, para acompañar a jóvenes afectados por el alcohol y las drogas. Casi cuarenta años después, aquel trabajo continúa en varios países y, desde 2023, también en Madrid.",
+      "founders": "Luis y Vangie Salazar, fundadores de Hogares Victoria Internacional.",
+      "steps": [
+        {
+          "year": "1986",
+          "title": "Lima",
+          "text": "Nace Centro Victoria en Barrios Altos."
+        },
+        {
+          "year": "+38 años",
+          "title": "América",
+          "text": "Se extiende por Sudamérica, Norteamérica y parte de Centroamérica."
+        },
+        {
+          "year": "2023",
+          "title": "Madrid",
+          "text": "Comienza la labor de Hogares Victoria en España."
+        },
+        {
+          "year": "2025",
+          "title": "Consolidación",
+          "text": "El hogar de acogida funciona todo el año: 38 personas atendidas."
+        }
+      ],
+      "cta": "Conoce nuestra historia"
+    },
+    "stories": {
+      "eyebrow": "Historias",
+      "title": [
+        "Voces que ya han",
+        "recorrido este camino."
+      ],
+      "intro": "Testimonios y entrevistas publicados por la propia organización. Nada de lo que aparece aquí está recreado.",
+      "cta": "Ver todas las historias"
+    },
+    "involve": {
+      "eyebrow": "Colabora",
+      "title": [
+        "Tu ayuda puede formar",
+        "parte de una nueva historia."
+      ],
+      "text": "Con tu colaboración podemos seguir ofreciendo acogida, alimento, acompañamiento y oportunidades a personas que necesitan comenzar de nuevo.",
+      "donateCta": "Donar ahora",
+      "donateNote": "El pago se realiza en PayPal. Esta web no recoge datos de pago.",
+      "ibanLabel": "O por transferencia",
+      "volunteerTitle": "Quiero ser voluntario",
+      "volunteerText": "Acompañar una salida a la calle, echar una mano en un taller, preparar una comida, conducir la furgoneta. Hace falta constancia, no ser especialista.",
+      "volunteerCta": "Quiero ser voluntario",
+      "otherCta": "Otras formas de colaborar"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": [
+        "Preguntas",
+        "y respuestas."
+      ],
+      "intro": "Si tu duda no está aquí, escríbenos o llámanos. Responderemos con calma.",
+      "cta": "Contactar",
+      "items": [
+        {
+          "q": "¿Qué hace Hogares Victoria?",
+          "a": "Somos una asociación sin ánimo de lucro de identidad cristiana. Acogemos y acompañamos a personas que afrontan problemas de adicción —drogas, alcohol, ludopatía y otras— y a sus familias: hogar de acogida en Quijorna (Madrid), sesiones individuales y grupales, intervención en lugares de consumo, talleres y apoyo para la reinserción."
+        },
+        {
+          "q": "¿Cómo puedo pedir orientación para mí o para un familiar?",
+          "a": "Llámanos al +34 647 672 300 o escribe a info@hogaresvictoria.es. También puedes usar el formulario de la página «Necesito ayuda». No hace falta que tengas nada decidido ni que des detalles médicos."
+        },
+        {
+          "q": "¿Los servicios tienen algún coste?",
+          "a": "Según la documentación publicada por la asociación, nuestros servicios son gratuitos. El acceso a una plaza en el hogar depende de la disponibilidad en cada momento y se valora caso por caso."
+        },
+        {
+          "q": "¿Sois un centro médico o un servicio de urgencias?",
+          "a": "No. Hogares Victoria no es un centro sanitario ni presta atención de urgencias. Cuando una situación requiere una atención más especializada, derivamos a otros recursos: en 2025 acompañamos a 22 personas hasta la Asociación Betel. Ante una emergencia, llama al 112."
+        },
+        {
+          "q": "¿Qué papel tiene la fe cristiana?",
+          "a": "La fe forma parte de nuestra identidad y de nuestra misión: la consejería, el discipulado y la restauración espiritual están en el centro del acompañamiento. Si tienes dudas sobre cómo encaja en tu caso, pregúntanos con total libertad."
+        },
+        {
+          "q": "¿Cómo puedo colaborar?",
+          "a": "Puedes donar por PayPal o por transferencia bancaria, hacerte voluntario o proponer una colaboración como empresa o entidad. Toda la información está en la página «Colabora»."
+        },
+        {
+          "q": "¿Dónde puedo consultar las cuentas y las memorias?",
+          "a": "En la página «Impacto y transparencia» publicamos íntegras las memorias de actividades y las memorias económicas de 2024 y 2025, firmadas por la dirección."
+        }
+      ]
+    },
+    "closing": {
+      "title": [
+        "La esperanza",
+        "también se construye",
+        "entre todos."
+      ],
+      "text": "Tanto si buscas ayuda como si quieres ofrecerla, aquí empieza la conversación.",
+      "ctaHelp": "Necesito ayuda",
+      "ctaJoin": "Quiero colaborar"
+    }
+  },
+  "impactMetrics": {
+    "residential": {
+      "label": "Personas atendidas en los hogares",
+      "detail": "Para superar la adicción a drogas y alcohol."
+    },
+    "outpatient": {
+      "label": "Participantes en el programa ambulatorio",
+      "detail": "Denominado en la memoria «Ambulatorio 24 Horas en Victoria»."
+    },
+    "referred": {
+      "label": "Personas derivadas a Asociación Betel",
+      "detail": "Casos de adicción avanzada derivados a un recurso más especializado."
+    },
+    "sessions": {
+      "label": "Sesiones individuales y grupales",
+      "detail": "Expresión de la memoria: «más de». Desglose 2025: 355 grupales y 85 individuales."
+    },
+    "familySessions": {
+      "label": "Sesiones de apoyo familiar",
+      "detail": "Acompañamiento a familiares de personas con adicciones."
+    },
+    "campaigns": {
+      "label": "Campañas de sensibilización",
+      "detail": "Sobre los peligros del alcohol, las drogas y la ludopatía."
+    },
+    "courses": {
+      "label": "Cursos de formación",
+      "detail": "Con énfasis en música, hostelería y manualidades."
+    },
+    "completed": {
+      "label": "Personas formadas tras su deshabituación",
+      "detail": "Beneficiarias de los cursos que habían completado su deshabituación, según la memoria."
+    }
+  },
+  "videos": {
+    "play": "Reproducir «{title}»",
+    "consent": "Al reproducir el vídeo se conectará con YouTube (modo de privacidad mejorada).",
+    "watchOnYoutube": "Ver en YouTube",
+    "published": "Publicado en YouTube · {date}",
+    "duration": "Duración {duration}",
+    "dialogLabel": "Vídeo: {title}",
+    "testimony": {
+      "title": "Testimonio de vida",
+      "description": "Un vídeo breve que, según su propia descripción, muestra «de dónde Cristo rescató a nuestro pastor». El origen personal de lo que hoy hace la asociación en Madrid."
+    },
+    "tbn": {
+      "title": "Entrevista al pastor Alfredo Pedraza en TBN España",
+      "description": "Presentación del ministerio a nivel mundial y de su misión en España, en el plató de TBN España."
+    },
+    "presentation": {
+      "title": "Presentación Hogares Victoria Internacional",
+      "description": "Una panorámica de la organización internacional de la que forma parte el proyecto español."
+    },
+    "trailer": {
+      "title": "Tráiler de Hogares Victoria de España",
+      "description": "Un resumen breve del trabajo del equipo en Madrid."
+    },
+    "benavente": {
+      "title": "Testimonio en Plaza Benavente",
+      "description": "Grabado en la Plaza de Jacinto Benavente, uno de los puntos de intervención en calle del centro de Madrid."
+    }
+  },
+  "help": {
+    "eyebrow": "Necesito ayuda",
+    "title": [
+      "No tienes que",
+      "afrontarlo solo."
+    ],
+    "intro": "Si estás pasando por una adicción, o si acompañas a alguien que la vive, puedes hablar con nosotros. No necesitas tener nada preparado ni decidido.",
+    "callTitle": "Llámanos",
+    "callText": "La forma más directa de contactar es el teléfono.",
+    "writeTitle": "Escríbenos",
+    "writeText": "Si prefieres escribir, usa el correo o el formulario de esta página.",
+    "emergencyTitle": "Si la situación es urgente",
+    "emergencyText": "Ante una emergencia médica o un riesgo inmediato para la vida, llama al 112. Es el número de emergencias de toda España y atiende las 24 horas. Este formulario no es un servicio de urgencias.",
+    "whatTitle": "Qué es Hogares Victoria",
+    "whatText": "Somos una asociación sin ánimo de lucro con un hogar de acogida en Quijorna (Madrid) y una sede administrativa en la ciudad. Acompañamos a personas afectadas por las adicciones y por la vulnerabilidad social. Según la documentación publicada por la asociación, nuestros servicios son gratuitos.",
+    "offerTitle": "Qué te podemos ofrecer",
+    "offer": [
+      "Escucharte, sin juzgarte.",
+      "Explicarte en qué consiste nuestro programa de acogida residencial.",
+      "Acompañarte con sesiones individuales y grupales.",
+      "Orientar también a tu familia.",
+      "Ayudar con necesidades básicas como alimentación o higiene.",
+      "Derivarte a un recurso más especializado si es lo que necesitas."
+    ],
+    "notTitle": "Qué no somos",
+    "notText": "No somos un centro sanitario ni un servicio de urgencias. Cuando una situación requiere atención profesional especializada, derivamos: en 2025 acompañamos a 22 personas hasta la Asociación Betel por este motivo.",
+    "afterTitle": "Qué ocurre después",
+    "afterText": "Nos pondremos en contacto contigo para hablar con calma de tu situación y explicarte cómo funciona el programa. El acceso a una plaza en el hogar depende de la disponibilidad en cada momento y se valora caso por caso.",
+    "formTitle": "Escríbenos",
+    "formIntro": "Solo necesitamos lo imprescindible para responderte. No incluyas informes médicos ni datos de salud: si hace falta hablar de eso, lo haremos directamente contigo.",
+    "familyTitle": "¿Escribes por un familiar?",
+    "familyText": "La adicción nunca afecta a una sola persona. También acompañamos a madres, padres, parejas, hijos y hermanos."
+  },
+  "about": {
+    "eyebrow": "Quiénes somos",
+    "title": [
+      "Una asociación",
+      "nacida de la experiencia."
+    ],
+    "intro": "Hogares Victoria comenzó en 1986 en un barrio de Lima y hoy continúa en Madrid. Entre medias hay casi cuatro décadas de personas que decidieron acompañar a otras por donde ellas mismas habían pasado.",
+    "identity": {
+      "eyebrow": "Identidad",
+      "title": "Qué somos",
+      "p1": "La Asociación Hogares Victoria de España es una entidad civil sin ánimo de lucro, de identidad cristiana, inscrita en el Registro Nacional de Asociaciones del Ministerio del Interior (Sección 1.ª, n.º 626775).",
+      "p2": "Nos dedicamos a la atención residencial y al acompañamiento integral de personas con problemas de adicciones y en situación de vulnerabilidad social. Nuestra labor se dirige a la orientación, la prevención, la deshabituación y la reinserción, y se presta de forma gratuita.",
+      "data": [
+        {
+          "k": "NIF",
+          "v": "G56681133"
+        },
+        {
+          "k": "Registro Nacional",
+          "v": "Sección 1.ª · n.º 626775"
+        },
+        {
+          "k": "Sedes",
+          "v": "Quijorna · Madrid"
+        },
+        {
+          "k": "Responsable",
+          "v": "Pastor Alfredo Pedraza Soriano"
+        }
+      ]
+    },
+    "origin": {
+      "eyebrow": "Origen",
+      "title": "Barrios Altos, 1986.",
+      "p1": "El 30 de abril de 1986, Hogares Victoria —entonces llamada Centro Victoria— abrió sus puertas en Barrios Altos, Cercado de Lima, con un objetivo claro: restaurar vidas y acompañar espiritualmente a jóvenes con adicción al alcohol y las drogas.",
+      "p2": "Con los años, la organización se extendió por distintos países de Sudamérica, Norteamérica y parte de Centroamérica, siendo reconocida en los lugares donde opera. La web anterior de la asociación mencionaba «más de 100 hogares por todo el mundo»; mantenemos esa cifra como declaración institucional pendiente de actualizar.",
+      "foundersTitle": "Fundadores internacionales",
+      "foundersText": "Luis y Vangie Salazar fundaron Hogares Victoria Internacional, la organización de la que forma parte el proyecto español."
+    },
+    "timeline": {
+      "eyebrow": "Cronología",
+      "title": "Hitos documentados",
+      "items": [
+        {
+          "year": "1986",
+          "title": "Nace Centro Victoria en Lima",
+          "text": "El 30 de abril, en Barrios Altos (Cercado de Lima), comienza la labor que más tarde se conocería como Hogares Victoria."
+        },
+        {
+          "year": "1986 — hoy",
+          "title": "La obra se extiende",
+          "text": "A lo largo de casi cuatro décadas, la organización llega a Sudamérica, Norteamérica y parte de Centroamérica."
+        },
+        {
+          "year": "2023",
+          "title": "Llegada a Madrid",
+          "text": "Comienza la actividad en España. La memoria económica de 2025 cifra en dos años y medio la presencia de la asociación en Madrid."
+        },
+        {
+          "year": "2024",
+          "title": "Primer ejercicio documentado",
+          "text": "Sede administrativa en la Avenida de Badajoz todo el año; las cuentas recogen además las primeras mensualidades del hogar de acogida de Calle Real 31, en Quijorna."
+        },
+        {
+          "year": "2025",
+          "title": "Consolidación",
+          "text": "El recurso residencial funciona de forma continua todo el año: 38 personas atendidas en los hogares y más de 420 sesiones individuales y grupales."
+        }
+      ]
+    },
+    "spain": {
+      "eyebrow": "España",
+      "title": "Madrid, desde 2023.",
+      "p1": "El proyecto español articula acogida residencial, prevención, intervención comunitaria y reinserción. Sus actividades se desarrollan en la Comunidad de Madrid, con especial incidencia en entornos con presencia de consumo activo y exclusión social.",
+      "p2": "La asociación mantiene dos sedes: el hogar de acogida de Quijorna, donde se ejecuta el programa de intervención, y una sede administrativa en Madrid destinada a gestión, coordinación y atención externa."
+    },
+    "mission": {
+      "eyebrow": "Propósito",
+      "missionTitle": "Misión",
+      "missionText": "Acompañar a quienes luchan contra las adicciones con apoyo integral, amor y esperanza en Cristo. A través de la consejería, el discipulado y la restauración espiritual, les ayudamos a encontrar un nuevo propósito y a convertirse en agentes de cambio para su familia y su comunidad.",
+      "visionTitle": "Visión",
+      "visionText": "Ser un hogar de acogida donde cada persona encuentre el apoyo, la esperanza y el amor de Cristo necesarios para restaurar su vida y comenzar de nuevo.",
+      "goalTitle": "Expectativa",
+      "goalText": "Ampliar la red de hogares de acogida en España y Europa para llegar a quienes más lo necesitan, brindando sustento físico y espiritual y enseñando valores y principios que faciliten la reintegración plena en la familia y en la sociedad.",
+      "goalNote": "Es una meta de futuro, no una red ya existente en Europa."
+    },
+    "principles": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Principios de nuestro modelo",
+      "intro": "Así describe la Memoria de Actividades 2025 la forma de trabajar del hogar.",
+      "items": [
+        {
+          "title": "Dignidad",
+          "text": "Promover la dignidad de cada persona: nadie se reduce a su adicción."
+        },
+        {
+          "title": "Autonomía",
+          "text": "Recuperar la capacidad de sostener la propia vida, paso a paso."
+        },
+        {
+          "title": "Convivencia",
+          "text": "Un hogar con rutinas, comidas compartidas y responsabilidades repartidas."
+        },
+        {
+          "title": "Corresponsabilidad",
+          "text": "Acompañamos, no sustituimos: cada persona sostiene su propio proceso."
+        },
+        {
+          "title": "Acompañamiento cercano",
+          "text": "Atención personalizada en un entorno de convivencia."
+        },
+        {
+          "title": "Restauración",
+          "text": "Personal, social y espiritual, con la mirada puesta en la reinserción comunitaria."
+        }
+      ]
+    },
+    "faith": {
+      "eyebrow": "Nuestra fe",
+      "title": "De dónde viene esta manera de mirar",
+      "text": "Hogares Victoria es una entidad cristiana. Esa fe explica por qué creemos que ninguna vida está perdida y por qué la puerta sigue abierta. Dos textos bíblicos acompañan a la asociación desde su web original.",
+      "verse1": "Porque él librará al menesteroso que clamare, y al afligido que no tuviere quien le socorra.",
+      "verse1Ref": "Salmos 72:12 (RVR1960)",
+      "verse2": "Él levanta del polvo al pobre, y del muladar exalta al menesteroso.",
+      "verse2Ref": "1 Samuel 2:8 (RVR1960)"
+    },
+    "recognition": {
+      "eyebrow": "Reconocimientos",
+      "title": "Lo que otros han reconocido",
+      "congressTitle": "Congreso de la República del Perú",
+      "congressText": "La segunda vicepresidenta del Congreso del Perú, Digna Calle Lobatón, reconoció a 23 pastores de Hogares Victoria por más de 30 años de labor misionera y obra social ininterrumpida en el país.",
+      "congressQuote": "Ustedes son un testimonio de vida, una muestra que podemos salir adelante siempre de la mano de Dios.",
+      "congressQuoteSource": "Palabras de la parlamentaria durante el acto, según la web oficial de la asociación",
+      "chorrillosTitle": "Chorrillos (Lima, Perú)",
+      "chorrillosText": "Reconocimiento del Ayuntamiento de Chorrillos (Perú) a nuestro pastor en España, Alfredo Pedraza.",
+      "dateNote": "La documentación disponible recoge estos actos, pero no su fecha exacta."
+    },
+    "team": {
+      "eyebrow": "Equipo",
+      "title": "Responsable en España",
+      "name": "Pastor Alfredo Pedraza Soriano",
+      "role": "Director de la Asociación Hogares Victoria de España",
+      "text": "Firma las memorias de actividades y económicas de la asociación y es la persona de referencia del proyecto en España. El equipo se completa con responsables y voluntariado comprometido, «elemento clave en la sostenibilidad del proyecto», según la memoria de 2025."
+    },
+    "cta": {
+      "title": "Así se traduce todo esto en el día a día.",
+      "work": "Conoce nuestra labor",
+      "impact": "Ver impacto"
+    }
+  },
+  "work": {
+    "eyebrow": "Nuestra labor",
+    "title": [
+      "Siete maneras",
+      "de acompañar."
+    ],
+    "intro": "No es un programa único: es una secuencia de apoyos que se adapta al momento de cada persona. Esto es lo que recogen nuestras memorias de actividades.",
+    "indexLabel": "Programas",
+    "includes": "Qué incluye",
+    "forWhom": "A quién se dirige",
+    "programs": {
+      "acogida": {
+        "title": "Acogida residencial",
+        "text": "El eje central de nuestra actividad es el programa de acogida residencial en el hogar de Quijorna. El modelo se basa en la convivencia, la corresponsabilidad y el acompañamiento cercano.",
+        "list": [
+          "Alojamiento y manutención.",
+          "Acompañamiento individualizado.",
+          "Rutinas estructuradas.",
+          "Hábitos saludables y responsabilidad personal.",
+          "Apoyo emocional y espiritual.",
+          "Preparación para la reinserción social."
+        ],
+        "forWhom": "Personas que afrontan problemas de adicción y aceptan participar en un modelo de convivencia, corresponsabilidad y acompañamiento cercano.",
+        "note": "La disponibilidad de plazas es limitada y varía. Antes de nada, lo mejor es hablar con nosotros."
+      },
+      "acompanamiento": {
+        "title": "Acompañamiento personal",
+        "text": "Orientación y seguimiento a lo largo de todo el proceso. En las memorias aparecen como sesiones individuales y grupales —más de 420 en 2025— y como un programa ambulatorio.",
+        "list": [
+          "Sesiones individuales de orientación y seguimiento.",
+          "Grupos de autoayuda y apoyo mutuo.",
+          "Consejería y acompañamiento espiritual.",
+          "Seguimiento continuo del progreso de cada persona."
+        ],
+        "forWhom": "Personas en proceso de deshabituación, residan o no en el hogar.",
+        "note": "Las memorias usan el término «terapia» para estas sesiones. Se trata de un acompañamiento social, educativo y espiritual que no sustituye a la atención sanitaria o psicológica profesional."
+      },
+      "calle": {
+        "title": "Intervención y prevención en calle",
+        "text": "Parte de nuestro trabajo ocurre fuera del hogar: en parques, estaciones y asentamientos con consumo activo. El objetivo es estar, escuchar y dejar una puerta abierta.",
+        "list": [
+          "Contacto directo en lugares de consumo.",
+          "Orientación y derivación a recursos.",
+          "Sensibilización y prevención.",
+          "Entrega de alimento, agua y productos de higiene."
+        ],
+        "placesTitle": "Zonas donde hemos intervenido",
+        "places": [
+          "Plaza de Jacinto Benavente",
+          "San Cristóbal",
+          "Villaverde Alto",
+          "Calle Bascuñuelos",
+          "Parque El Paraíso (Simancas)",
+          "Ópera"
+        ],
+        "note": "Ubicaciones documentadas en las memorias de 2024 y 2025. No son puntos de atención permanente: para pedir ayuda, lo más directo es el teléfono."
+      },
+      "familias": {
+        "title": "Apoyo a las familias",
+        "text": "La adicción nunca afecta a una sola persona. Por eso mantenemos sesiones específicas para que los familiares puedan entender y afrontar las dificultades relacionadas con la adicción de un ser querido: 82 en 2025.",
+        "list": [
+          "Sesiones de apoyo y orientación a familiares.",
+          "Talleres para familias afectadas por adicciones.",
+          "Acompañamiento en la reintegración familiar."
+        ],
+        "forWhom": "Madres, padres, parejas, hijos, hermanos y personas cercanas a alguien que atraviesa una adicción."
+      },
+      "formacion": {
+        "title": "Formación y desarrollo personal",
+        "text": "Los talleres dan estructura al tiempo, devuelven confianza y, en algunos casos, abren una puerta laboral. En 2025 se organizaron 3 cursos de formación.",
+        "list": [
+          "Prevención de recaídas.",
+          "Habilidades sociales y gestión emocional.",
+          "Autoestima.",
+          "Clases de inglés básico.",
+          "Música, hostelería y manualidades.",
+          "Dinámicas grupales formativas."
+        ],
+        "note": "Relación de talleres recogida en las memorias de 2024 y 2025. La oferta concreta depende del periodo y de los recursos disponibles."
+      },
+      "reinsercion": {
+        "title": "Reinserción social",
+        "text": "La reinserción no se reduce a encontrar un empleo: tiene que ver con la autonomía, con sostener una rutina, con recuperar relaciones y con volver a sentirse parte de un lugar.",
+        "list": [
+          "Autonomía personal y gestión de la vida cotidiana.",
+          "Recuperación de vínculos familiares y sociales.",
+          "Actividades recreativas y comunitarias.",
+          "Preparación para la vida fuera del hogar."
+        ],
+        "forWhom": "Personas que avanzan en su proceso y preparan la salida del programa residencial."
+      },
+      "necesidades": {
+        "title": "Cobertura de necesidades básicas",
+        "text": "Antes de cualquier proceso hay necesidades que no esperan. La memoria de 2025 recoge el apoyo material que la asociación presta de forma continuada, sostenido en parte con donaciones de alimentos.",
+        "list": [
+          "Alimentación.",
+          "Productos de higiene.",
+          "Transporte para gestiones médicas y administrativas."
+        ]
+      }
+    },
+    "cta": {
+      "title": "¿Crees que podemos ayudarte?",
+      "text": "No hace falta que tengas nada decidido. Una llamada o un correo son suficientes para empezar a hablar.",
+      "button": "Necesito ayuda"
+    }
+  },
+  "storiesPage": {
+    "eyebrow": "Historias",
+    "title": [
+      "Lo que cuentan",
+      "quienes lo han vivido."
+    ],
+    "intro": "Material real, publicado por la propia organización en su canal oficial de YouTube. No hay testimonios recreados ni citas atribuidas a personas que no las hayan dado.",
+    "featured": "Destacado",
+    "allTitle": "Todo el material",
+    "channel": "Canal oficial de YouTube",
+    "momentsEyebrow": "Momentos",
+    "momentsTitle": "La vida del hogar, en imágenes",
+    "momentsIntro": "Fotografías aportadas por la asociación. Protegemos la identidad de las personas atendidas en situaciones de vulnerabilidad.",
+    "aboutTitle": "Sobre este material",
+    "aboutText": "Los cinco vídeos proceden del canal oficial de la asociación y estaban publicados o enlazados en su web anterior. Hemos verificado su título y autoría antes de incorporarlos.",
+    "privacyTitle": "Reproducción y privacidad",
+    "privacyText": "Los vídeos no se cargan hasta que decides reproducirlos. Al hacerlo, tu navegador se conecta con YouTube en modo de privacidad mejorada y se aplican las condiciones de ese servicio.",
+    "ctaTitle": "¿Y si la siguiente historia fuera la tuya?",
+    "ctaText": "Si estás pasando por una adicción, o acompañas a alguien que la vive, podemos hablar."
+  },
+  "impactPage": {
+    "eyebrow": "Impacto y transparencia",
+    "title": [
+      "Las cuentas claras,",
+      "el trabajo a la vista."
+    ],
+    "intro": "Publicamos nuestras memorias de actividades y económicas completas. Aquí están resumidas; los documentos originales se pueden descargar íntegros.",
+    "resultsEyebrow": "Resultados",
+    "resultsTitle": "Resultados de 2025",
+    "whyTitle": "Por qué no sumamos estas cifras",
+    "whyText": "Las personas atendidas en los hogares, las que participan en el programa ambulatorio y las derivadas a otros recursos pueden ser en parte las mismas. Sumarlas daría un total de beneficiarios que no es real.",
+    "source2025": "Fuente: Memoria Anual de Actividades 2025. Cifras de ese ejercicio, no acumuladas.",
+    "compareEyebrow": "Comparación",
+    "compareTitle": "2024 y 2025, lado a lado",
+    "compareIntro": "Dos ejercicios consecutivos, cada uno con sus propias cifras.",
+    "activity": "Actividad",
+    "discrepancyTitle": "Una discrepancia que no ocultamos",
+    "discrepancyText": "La memoria de 2024 habla de «más de 280 sesiones», pero su propio desglose (260 grupales y 60 individuales) suma 320. Mostramos la expresión literal del documento hasta que la asociación confirme la cifra correcta.",
+    "economyEyebrow": "Economía",
+    "economyTitle": "De dónde viene y a dónde va cada euro",
+    "economyIntro": "Ejercicio 2025, según la memoria económica firmada por la dirección.",
+    "income": "Ingresos",
+    "expenses": "Gastos",
+    "surplus": "Superávit",
+    "incomeBreakdown": "Origen de los ingresos 2025",
+    "expenseBreakdown": "Destino de los gastos 2025",
+    "incomeLines": {
+      "keyrings": "Venta de llaveros (talleres)",
+      "donations": "Donaciones",
+      "parent": "Transferencias de la casa matriz (Perú)",
+      "fees": "Cuotas de socios",
+      "grants": "Subvenciones públicas"
+    },
+    "expenseLines": {
+      "rentHome": "Alquiler del hogar de acogida (Quijorna)",
+      "rentOffice": "Alquiler de la sede (Av. de Badajoz)",
+      "van": "Furgoneta (compra y seguro)",
+      "utilities": "Suministros de las dos sedes",
+      "transport": "Bonos de transporte",
+      "food": "Alimentación (compra de víveres)",
+      "cleaning": "Materiales de limpieza",
+      "outreach": "Intervención en lugares de consumo",
+      "workshops": "Talleres de prevención e inglés",
+      "office": "Material de oficina"
+    },
+    "economy2024": "En 2024: ingresos de {income}, gastos de {expenses} y superávit de {surplus}. Tampoco hubo subvenciones públicas.",
+    "fundingTitle": "Cómo se financia la asociación",
+    "fundingText": "La principal fuente es la solidaridad privada: donaciones, cuotas de socios y la venta de llaveros elaborados en los talleres, junto con transferencias de la casa matriz en Perú. En los dos ejercicios publicados no consta ninguna subvención pública.",
+    "docsEyebrow": "Documentos",
+    "docsTitle": "Memorias oficiales",
+    "docsIntro": "Documentos completos, tal y como fueron firmados por la dirección de la asociación.",
+    "docActivity": "Memoria de Actividades {year}",
+    "docEconomic": "Memoria Económica {year}",
+    "docMeta": "PDF · {size} MB",
+    "ctaTitle": "Puedes sostener esto.",
+    "ctaText": "Cada euro que entra aparece en la memoria del año siguiente.",
+    "ctaButton": "Colaborar"
+  },
+  "donate": {
+    "eyebrow": "Colabora y dona",
+    "title": [
+      "Sostener un hogar",
+      "también es tarea tuya."
+    ],
+    "intro": "En 2025 toda la actividad de la asociación en Madrid se sostuvo con 37.730,96 €, sin subvenciones públicas: solo con socios, donantes y lo que se fabrica en los talleres.",
+    "waysLabel": "Formas de ayudar",
+    "paypal": {
+      "title": "Donar por PayPal",
+      "text": "El botón abre la página de donación publicada por la asociación. El pago se realiza íntegramente en PayPal: esta web no recoge ni almacena ningún dato de pago.",
+      "button": "Donar con PayPal"
+    },
+    "transfer": {
+      "title": "Transferencia bancaria",
+      "text": "Si prefieres hacerlo desde tu banco, estos son los datos publicados por la asociación.",
+      "holder": "Titular",
+      "bank": "Banco",
+      "iban": "IBAN",
+      "bic": "BIC / SWIFT",
+      "concept": "Si quieres que podamos agradecértelo o enviarte un justificante, indica tu nombre en el concepto y escríbenos a info@hogaresvictoria.es.",
+      "recurringTitle": "¿Una aportación periódica?",
+      "recurringText": "Puedes programar una transferencia periódica desde tu propio banco con estos datos. No tenemos activada una suscripción automática."
+    },
+    "whereTitle": "A dónde va tu donativo",
+    "whereText": "La mayor parte del presupuesto sostiene lo esencial: el alquiler del hogar y de la sede, los suministros, la alimentación, el transporte y los talleres. El desglose completo está en la memoria económica.",
+    "stats": [
+      {
+        "k": "0 €",
+        "v": "Subvenciones públicas recibidas en 2025"
+      },
+      {
+        "k": "37.730,96 €",
+        "v": "Gasto total del ejercicio 2025"
+      },
+      {
+        "k": "15.600 €",
+        "v": "Alquiler anual del hogar de acogida"
+      }
+    ],
+    "volunteerTitle": "Hazte voluntario",
+    "volunteerText": "Tu tiempo también cuenta. Acompañar, cocinar, conducir, enseñar: cuéntanos qué puedes aportar.",
+    "volunteerCta": "Quiero ser voluntario",
+    "inKindTitle": "Alimentos, material o servicios",
+    "inKindText": "Si quieres aportar alimentos, material o servicios, escríbenos antes: así nos aseguramos de que lo que llega es lo que hace falta en ese momento.",
+    "institutionalTitle": "Empresas y entidades",
+    "institutionalText": "Empresas, entidades y administraciones que quieran conocer el proyecto o colaborar con él.",
+    "institutionalCta": "Escríbenos",
+    "taxTitle": "Desgravación fiscal",
+    "taxText": "Las deducciones por donativos dependen del régimen fiscal de cada entidad. Todavía no podemos confirmar el de la asociación, así que preferimos no afirmar nada. Escríbenos y lo consultamos contigo.",
+    "seeReports": "Ver todas las memorias"
+  },
+  "volunteer": {
+    "eyebrow": "Voluntariado",
+    "title": [
+      "Tu tiempo también",
+      "puede cambiar vidas."
+    ],
+    "intro": "Buena parte de lo que ocurre en Hogares Victoria lo sostienen personas voluntarias. La memoria de 2025 lo dice con todas las letras: el voluntariado comprometido es un elemento clave en la sostenibilidad del proyecto.",
+    "whatTitle": "Qué significa participar",
+    "whatText": "El voluntariado aquí es muy concreto: acompañar una salida a la calle, echar una mano en un taller, ayudar con una gestión, conducir la furgoneta, preparar una comida, estar un rato. No hace falta ser especialista. Hace falta ser constante y respetuoso.",
+    "areas": [
+      "Salidas a la calle",
+      "Talleres",
+      "Cocina y alimentos",
+      "Transporte",
+      "Gestiones y acompañamiento",
+      "Otra"
+    ],
+    "expectTitle": "Qué puedes esperar de nosotros",
+    "expect": [
+      "Te contestaremos y hablaremos contigo antes de nada.",
+      "Te explicaremos en qué consiste cada actividad y qué se espera de ti.",
+      "No te pondremos en una situación para la que no estés preparado.",
+      "Respetaremos tu disponibilidad real."
+    ],
+    "formTitle": "Cuéntanos quién eres",
+    "formIntro": "Rellena el formulario y te escribiremos. Si prefieres llamar, el teléfono está al lado."
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": [
+      "Hablemos."
+    ],
+    "intro": "Para pedir ayuda, ofrecerla o preguntar cualquier cosa sobre la asociación.",
+    "helpBoxTitle": "¿Buscas ayuda para ti o para alguien cercano?",
+    "helpBoxText": "Tenemos una página pensada exactamente para eso, con todo lo que conviene saber antes de llamar.",
+    "formTitle": "Escríbenos",
+    "formIntro": "Te responderemos al correo o al teléfono que nos indiques.",
+    "placesTitle": "Dónde estamos",
+    "home": "Hogar de acogida",
+    "office": "Sede administrativa",
+    "placesNote": "Direcciones que constan en la documentación de la asociación. Antes de acudir en persona, llama o escribe para concertar la visita.",
+    "dataTitle": "Datos identificativos",
+    "data": {
+      "name": "Denominación",
+      "nif": "NIF",
+      "registry": "Registro Nacional de Asociaciones",
+      "registryValue": "Sección 1.ª, número 626775",
+      "director": "Responsable",
+      "directorValue": "Pastor Alfredo Pedraza Soriano"
+    },
+    "channel": "YouTube"
+  },
+  "forms": {
+    "required": "Obligatorio",
+    "optional": "opcional",
+    "fields": {
+      "forWhom": "¿Para quién escribes?",
+      "forWhomMe": "Para mí",
+      "forWhomOther": "Para otra persona",
+      "forWhomPro": "Soy profesional de otra entidad",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "location": "Localidad o zona",
+      "message": "Mensaje",
+      "messageHelpPlaceholder": "Cuéntanos lo que quieras. No hace falta dar detalles médicos.",
+      "messagePlaceholder": "¿En qué podemos ayudarte?",
+      "reason": "Motivo",
+      "reasons": {
+        "info": "Necesito información",
+        "collaborate": "Quiero colaborar",
+        "donations": "Donaciones",
+        "institutional": "Contacto institucional",
+        "press": "Medios de comunicación",
+        "other": "Otra consulta"
+      },
+      "availability": "Disponibilidad",
+      "availabilityPlaceholder": "Por ejemplo: tardes entre semana, sábados por la mañana…",
+      "interests": "¿En qué te gustaría colaborar?",
+      "consent": "He leído y acepto la <link>política de privacidad</link>.",
+      "consentHint": "Usaremos tus datos únicamente para responderte.",
+      "honeypot": "No rellenes este campo"
+    },
+    "contactHint": "Indica al menos un correo o un teléfono para poder responderte.",
+    "submit": {
+      "help": "Enviar mensaje",
+      "contact": "Enviar mensaje",
+      "volunteer": "Enviar solicitud"
+    },
+    "sending": "Enviando…",
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "email": "Escribe un correo electrónico válido.",
+      "phone": "Escribe un teléfono válido.",
+      "tooShort": "Escribe al menos {min} caracteres.",
+      "tooLong": "Máximo {max} caracteres.",
+      "consent": "Necesitamos tu consentimiento para poder responderte.",
+      "contactMethod": "Indica un correo o un teléfono para poder responderte.",
+      "summary": "Revisa los campos marcados para poder enviar el formulario."
+    },
+    "status": {
+      "success": "Mensaje enviado. Gracias: te responderemos lo antes posible.",
+      "successVolunteer": "Solicitud enviada. Gracias por ofrecer tu tiempo: te escribiremos pronto.",
+      "notConfigured": "El envío automático de formularios todavía no está activado en esta web, así que tu mensaje NO se ha enviado. Puedes enviarlo desde tu correo con el botón de abajo o llamarnos al {phone}.",
+      "openMail": "Abrir en mi correo",
+      "rateLimited": "Has enviado varios mensajes seguidos. Espera unos minutos o escríbenos a {email}.",
+      "failed": "No se ha podido enviar el mensaje por un error técnico. Inténtalo de nuevo o escríbenos a {email}.",
+      "network": "No hay conexión con el servidor. Comprueba tu conexión o escríbenos a {email}."
+    }
+  },
+  "footer": {
+    "tagline": "Asociación sin ánimo de lucro dedicada a la acogida, la orientación y el acompañamiento de personas afectadas por las adicciones y la vulnerabilidad social.",
+    "motto": "Lo hemos vivido. Lo hemos sufrido. Lo hemos vencido.",
+    "navTitle": "Navegación",
+    "helpTitle": "Ayuda y contacto",
+    "supportTitle": "Colabora",
+    "legalTitle": "Información legal",
+    "legalData": "Registro Nacional de Asociaciones, Sección 1.ª, n.º 626775 · NIF G56681133",
+    "rights": "© {year} Asociación Hogares Victoria de España.",
+    "photos": "Fotografías cedidas por la asociación. Protegemos la identidad de las personas atendidas.",
+    "emergency": "Emergencias: 112",
+    "follow": "Síguenos"
+  },
+  "legal": {
+    "updated": "4 de noviembre de 2026",
+    "notice": {
+      "title": "Aviso legal",
+      "sections": [
+        {
+          "h": "Datos identificativos",
+          "p": "En cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico, se informa de que este sitio web es titularidad de la Asociación Hogares Victoria de España, con NIF G56681133, inscrita en el Registro Nacional de Asociaciones del Ministerio del Interior, Sección 1.ª, número 626775, con domicilio en Calle Real 31, Quijorna (Madrid). Teléfono: +34 647 672 300. Correo electrónico: info@hogaresvictoria.es."
+        },
+        {
+          "h": "Objeto",
+          "p": "Este sitio web informa sobre la actividad de la asociación y permite ponerse en contacto con ella, solicitar orientación, ofrecerse como voluntario y realizar donativos a través de proveedores externos."
+        },
+        {
+          "h": "Condiciones de uso",
+          "p": "El acceso a este sitio implica la aceptación de estas condiciones. La persona usuaria se compromete a hacer un uso adecuado de los contenidos y a no emplearlos con fines ilícitos o lesivos para terceros."
+        },
+        {
+          "h": "Propiedad intelectual",
+          "p": "Los textos, el logotipo y las fotografías de este sitio pertenecen a la Asociación Hogares Victoria de España o se utilizan con su autorización. No está permitida su reproducción sin consentimiento previo. Las citas bíblicas proceden de la versión Reina-Valera 1960."
+        },
+        {
+          "h": "Enlaces externos",
+          "p": "Este sitio contiene enlaces a servicios de terceros, como PayPal y YouTube. La asociación no se responsabiliza del contenido ni de las políticas de privacidad de esos servicios."
+        },
+        {
+          "h": "Responsabilidad sobre la información",
+          "p": "La información sobre programas, actividades y resultados procede de las memorias oficiales de la asociación. La disponibilidad de los servicios descritos depende de los recursos existentes en cada momento. Esta web no ofrece atención sanitaria ni de urgencias."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "sections": [
+        {
+          "h": "Responsable del tratamiento",
+          "p": "Asociación Hogares Victoria de España, NIF G56681133, con domicilio en Calle Real 31, Quijorna (Madrid). Contacto: info@hogaresvictoria.es."
+        },
+        {
+          "h": "Qué datos recogemos",
+          "p": "Únicamente los que facilitas voluntariamente en los formularios de ayuda, contacto y voluntariado: nombre, correo electrónico, teléfono si lo indicas, localidad, motivo de contacto, disponibilidad y el contenido de tu mensaje. Esta web no elabora perfiles publicitarios ni de comportamiento."
+        },
+        {
+          "h": "Datos de salud",
+          "p": "No solicitamos información médica ni datos relativos a la salud a través de esta web, y te pedimos que no los incluyas en los formularios. Si necesitas tratar una cuestión de ese tipo, lo haremos por un canal directo contigo."
+        },
+        {
+          "h": "Para qué los usamos",
+          "p": "Exclusivamente para responder a tu solicitud y, en su caso, mantener el contacto relativo a ella. No cedemos tus datos a terceros ni los utilizamos para enviarte comunicaciones comerciales."
+        },
+        {
+          "h": "Base jurídica",
+          "p": "El consentimiento que otorgas al enviar el formulario."
+        },
+        {
+          "h": "Cuánto tiempo los conservamos",
+          "p": "El tiempo necesario para atender tu solicitud y, después, durante los plazos legalmente exigibles. Transcurrido ese periodo, los datos se suprimen."
+        },
+        {
+          "h": "Tus derechos",
+          "p": "Puedes solicitar el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, y oponerte a su tratamiento, escribiendo a info@hogaresvictoria.es. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es)."
+        },
+        {
+          "h": "Proveedores",
+          "p": "La web se aloja en Vercel. Los mensajes de los formularios se envían por correo electrónico mediante un proveedor de envío transaccional. Los donativos se tramitan en PayPal, que actúa como responsable independiente. Los vídeos se alojan en YouTube y solo se cargan cuando decides reproducirlos."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "sections": [
+        {
+          "h": "Cookies propias",
+          "p": "Esta web utiliza una única cookie técnica («NEXT_LOCALE») para recordar el idioma que has elegido. Es necesaria para el funcionamiento del sitio y no requiere consentimiento."
+        },
+        {
+          "h": "Servicios externos",
+          "p": "Los vídeos de YouTube no se cargan automáticamente: solo se conectan con ese servicio, en su modo de privacidad mejorada (youtube-nocookie.com), cuando pulsas el botón de reproducción. En ese momento YouTube puede almacenar información en tu navegador según su propia política."
+        },
+        {
+          "h": "Analítica",
+          "p": "Esta web no incorpora herramientas de analítica ni de seguimiento publicitario. Si en el futuro se añadiera alguna, se implementaría antes un sistema de consentimiento conforme a la normativa."
+        },
+        {
+          "h": "Cómo gestionarlas",
+          "p": "Puedes eliminar o bloquear las cookies desde la configuración de tu navegador. Hacerlo no impide usar esta web, aunque el idioma dejará de recordarse entre visitas."
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Esta página no existe.",
+    "text": "Puede que el enlace sea antiguo o que la dirección esté mal escrita. Si buscabas ayuda, estás a un clic.",
+    "help": "Necesito ayuda",
+    "home": "Volver al inicio"
+  },
+  "error": {
+    "title": "Algo no ha funcionado.",
+    "text": "Ha ocurrido un error inesperado al cargar esta página. Puedes intentarlo de nuevo o llamarnos directamente.",
+    "retry": "Intentar de nuevo"
+  }
+}
